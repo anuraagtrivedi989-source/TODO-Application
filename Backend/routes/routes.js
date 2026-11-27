@@ -16,7 +16,7 @@ router.post("/add",async(req,res)=>{
         })
     }
     // console.log("Body", req.body)
-    
+
 
     const savedTask = await task.save();
     res.status(201).json({
@@ -95,7 +95,7 @@ router.put("/:id", async(req, res)=>{
 
             });
         }  
-        
+
         res.status(200).json({
             success:true,
             data:updatedTask
@@ -123,7 +123,7 @@ router.delete("/:id", async(req, res)=>{
             success:true,
             message:"task deleted sucessfully"
         })
-     
+
     }catch(error){
       res.status(500).json({
         success:false,
@@ -131,5 +131,3 @@ router.delete("/:id", async(req, res)=>{
       });
     }
 })
-
-module.exports = router
